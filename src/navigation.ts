@@ -1,8 +1,10 @@
-import { getPermalink, getBlogPermalink, getAsset } from './utils/permalinks';
+type HeaderLink = {
+  text: string;
+  href: string;
+};
 
 export const headerData = {
-  links: [
-  ],
+  links: [] as HeaderLink[],
 };
 
 export const footerData = {
@@ -18,8 +20,7 @@ export const footerData = {
       ],
     },
   ],
-  secondaryLinks: [
-  ],
+  secondaryLinks: [],
   socialLinks: [
     { ariaLabel: 'X', icon: 'tabler:brand-x', href: 'https://x.com/nuovotaka' },
     { ariaLabel: 'Youtube', icon: 'tabler:brand-youtube', href: 'https://www.youtube.com/@nuovotakatv' },

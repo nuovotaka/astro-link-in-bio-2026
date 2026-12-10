@@ -1,11 +1,9 @@
-```yaml
 name: CI
 
 on:
   pull_request:
     branches:
       - main
-
   push:
     branches:
       - main
@@ -17,7 +15,6 @@ jobs:
   check:
     name: Check
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,12 +22,12 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 12
+          version: 10
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 26.15
+          node-version: '26.15'
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
 
@@ -44,7 +41,6 @@ jobs:
     name: Build
     needs: check
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -52,12 +48,12 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 12
+          version: 10
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 26.15
+          node-version: '26.15'
           cache: pnpm
           cache-dependency-path: pnpm-lock.yaml
 
@@ -66,4 +62,3 @@ jobs:
 
       - name: Build application
         run: pnpm run build
-```

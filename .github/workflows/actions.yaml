@@ -1,3 +1,4 @@
+```yaml
 name: CI
 
 on:
@@ -22,7 +23,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v6
         with:
-          version: 12
+          version: 12.9.0
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
@@ -48,7 +49,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v6
         with:
-          version: 12
+          version: 12.9.0
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
@@ -62,3 +63,4 @@ jobs:
 
       - name: Build application
         run: pnpm run build
+```
